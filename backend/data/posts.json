@@ -1,0 +1,160 @@
+[
+  {
+    "id": "post-e9c0c94c",
+    "title": "New Video Game",
+    "description": "This is the best location of all time.",
+    "category": "Groceries",
+    "postcodeArea": "BA1",
+    "estimatedSaving": "5",
+    "verifiedCount": 0,
+    "isExpired": true,
+    "createdAt": "2026-12-23T11:12:43.149Z",
+    "lastVerifiedAt": "2026-12-23T11:12:43.149Z",
+    "comments": []
+  },
+  {
+    "id": "post-1",
+    "title": "Aldi & Lidl Yellow-Sticker Markdowns After 7:30pm",
+    "description": "The Bath Road Aldi and nearby Lidl consistently reduce bakery, fresh veg, and chilled meat by 50–75% after 7:30pm on weekdays. Best selection is usually on Tuesday and Wednesday evenings.",
+    "category": "Groceries",
+    "postcodeArea": "BA1",
+    "estimatedSaving": "£8–£15",
+    "verifiedCount": 14,
+    "isExpired": false,
+    "createdAt": "2026-12-10T18:30:00.000Z",
+    "lastVerifiedAt": "2026-12-22T19:45:00.000Z",
+    "comments": [
+      {
+        "id": "comment-101",
+        "author": "Samira K.",
+        "text": "Picked up two loaves of sourdough and salmon fillets for £3.40 total last night.",
+        "createdAt": "2026-12-22T20:10:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "post-2",
+    "title": "Central Library Warm Hub & Free Hot Drinks",
+    "description": "Manchester Central Library runs a dedicated Warm Space on the ground floor Mon–Sat (9am–5pm) with free tea, coffee, Wi-Fi, charging points, and quiet desks for remote work or study.",
+    "category": "Energy & Warm Spaces",
+    "postcodeArea": "M1",
+    "estimatedSaving": "£6–£10/day",
+    "verifiedCount": 21,
+    "isExpired": false,
+    "createdAt": "2026-12-05T10:00:00.000Z",
+    "lastVerifiedAt": "2026-12-23T09:15:00.000Z",
+    "comments": [
+      {
+        "id": "comment-102",
+        "author": "Callum T.",
+        "text": "Heaters are on full blast and the kettle station is stocked with decaf too.",
+        "createdAt": "2026-12-21T14:20:00.000Z"
+      },
+      {
+        "id": "comment-103",
+        "author": "Priya N.",
+        "text": "Great spot if you're trying to keep daytime heating off at home.",
+        "createdAt": "2026-12-23T09:15:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "post-3",
+    "title": "Two Together & Network Railcard 1/3 Off Off-Peak",
+    "description": "If you commute or travel off-peak around Bristol and the South West with a partner or housemate, splitting a £30 Two Together Railcard pays for itself in two return trips to Bath or Cardiff.",
+    "category": "Transport & Fuel",
+    "postcodeArea": "BS2",
+    "estimatedSaving": "£10–£25/trip",
+    "verifiedCount": 11,
+    "isExpired": false,
+    "createdAt": "2026-12-08T12:15:00.000Z",
+    "lastVerifiedAt": "2026-12-20T16:40:00.000Z",
+    "comments": []
+  },
+  {
+    "id": "post-4",
+    "title": "Hackney Community Tool & Kitchen Library Swap",
+    "description": "Dalston CLR James Library hosts a Saturday morning swap table (10am–1pm) for clean winter coats, small kitchen appliances, and kids' books. Bring what you can or take what you need.",
+    "category": "Free & Swaps",
+    "postcodeArea": "E8",
+    "estimatedSaving": "Free",
+    "verifiedCount": 17,
+    "isExpired": false,
+    "createdAt": "2026-12-12T09:30:00.000Z",
+    "lastVerifiedAt": "2026-12-21T11:50:00.000Z",
+    "comments": [
+      {
+        "id": "comment-104",
+        "author": "Jordan M.",
+        "text": "Swapped a slow cooker I never used for a sturdy winter parka and three paperbacks.",
+        "createdAt": "2026-12-21T12:05:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "post-5",
+    "title": "Kirkgate Market £1 Fruit & Veg Bowls Before Closing",
+    "description": "Several produce stalls near the back hall of Leeds Kirkgate Market clear remaining punnets of berries, tomatoes, and greens in £1 bowls from 4:15pm onwards, Monday to Saturday.",
+    "category": "Groceries",
+    "postcodeArea": "LS1",
+    "estimatedSaving": "£5–£12",
+    "verifiedCount": 19,
+    "isExpired": false,
+    "createdAt": "2026-12-14T15:45:00.000Z",
+    "lastVerifiedAt": "2026-12-22T16:30:00.000Z",
+    "comments": []
+  },
+  {
+    "id": "post-6",
+    "title": "Free Home Draught-Proofing Kits via Council Energy Advice",
+    "description": "Glasgow City Council's winter energy outreach desk at George Square is giving out free radiator foil, foam window draught excluders, and LED bulbs to local residents—no means test required.",
+    "category": "Energy & Warm Spaces",
+    "postcodeArea": "G1",
+    "estimatedSaving": "£15–£30",
+    "verifiedCount": 9,
+    "isExpired": false,
+    "createdAt": "2026-12-15T11:20:00.000Z",
+    "lastVerifiedAt": "2026-12-19T14:10:00.000Z",
+    "comments": [
+      {
+        "id": "comment-105",
+        "author": "Fiona B.",
+        "text": "Picked up two rolls of window seal and 4 bayonet LED bulbs in five minutes.",
+        "createdAt": "2026-12-19T14:15:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "post-7",
+    "title": "Asda Selly Oak Unleaded 6p/L Cheaper Than Forecourts",
+    "description": "Asda's automated petrol station off Barnes Hill has been consistently 5–7p per litre cheaper than nearby branded forecourts this month. Queues are shortest before 8:30am or after 8pm.",
+    "category": "Transport & Fuel",
+    "postcodeArea": "B15",
+    "estimatedSaving": "£3–£5/tank",
+    "verifiedCount": 8,
+    "isExpired": false,
+    "createdAt": "2026-12-16T07:50:00.000Z",
+    "lastVerifiedAt": "2026-12-22T08:10:00.000Z",
+    "comments": []
+  },
+  {
+    "id": "post-8",
+    "title": "Cardiff University Students' Union Free Surplus Bread & Veg",
+    "description": "Every Thursday at 3pm, the SU foyer table puts out surplus bakery items and seasonal veg boxes donated by local shops. Open to both students and local CF10 neighbours.",
+    "category": "Free & Swaps",
+    "postcodeArea": "CF10",
+    "estimatedSaving": "Free",
+    "verifiedCount": 12,
+    "isExpired": true,
+    "createdAt": "2026-12-03T14:00:00.000Z",
+    "lastVerifiedAt": "2026-12-17T15:30:00.000Z",
+    "comments": [
+      {
+        "id": "comment-106",
+        "author": "Owen R.",
+        "text": "Paused over the Christmas break—should restart in mid-January.",
+        "createdAt": "2026-12-18T10:00:00.000Z"
+      }
+    ]
+  }
+]
