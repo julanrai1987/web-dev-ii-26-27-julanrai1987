@@ -119,7 +119,6 @@ router.get('/', async (req, res, next) => {
                 }
                 return new Date(b.lastVerifiedAt) - new Date(a.lastVerifiedAt);
             }
-            // Default: "recent" by lastVerifiedAt descending, then createdAt descending
             const verifiedDiff = new Date(b.lastVerifiedAt) - new Date(a.lastVerifiedAt);
             if (verifiedDiff !== 0) {
                 return verifiedDiff;
